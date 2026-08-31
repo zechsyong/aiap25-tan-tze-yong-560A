@@ -1,9 +1,9 @@
 # AIAP Technical Assessment — Decision Log
 
 **Candidate name (as in NRIC):**
-
+Tan Tze Yong (Chen Zhirong)
 **Email (as used in your application):**
-
+zechsyong@outlook.com
 ---
 
 ## A note on this document
@@ -23,9 +23,11 @@ Note: If it helps your decision-making, you may assume and list out the stakehol
 
 
 **Your answer:**
+Every year which period do you see the book being cancelled or never shows up?
+This will allow me to pull out the relevant data during the month where the guest did not show-up or cancel the booking.
 
-
-
+Feedback from customer about room rate during occasion which compared to the first question above.
+This question will let us know which period of the year and how is our room rates.
 
 
 ---
@@ -36,6 +38,7 @@ Restate, in your own words, the refined problem you decided to solve. List your 
 
 
 **Your answer:**
+The room rate which are set for each period of the year which could lead to customer cancelling or no-show to seek other hotel that are cheaper. Room rates that are too expensive during low peak period may lead to cancellation and room rates that are too cheap during peak period will lead to losses.
 
 
 
